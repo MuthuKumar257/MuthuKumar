@@ -2,6 +2,10 @@ import type { ProjectId } from './routes.js'
 
 import syncWaveApp from '../../assets/projects/SyncWave.png'
 
+import sriAmman1 from '../../assets/projects/SriAmman1.png'
+import sriAmman2 from '../../assets/projects/SriAmman2.png'
+import sriAmman3 from '../../assets/projects/SriAmman3.png'
+
 import tokenTrim1 from '../../assets/projects/TokenTrim1.png'
 import tokenTrim2 from '../../assets/projects/TokenTrim2.png'
 import tokenTrim3 from '../../assets/projects/TokenTrim3.png'
@@ -271,6 +275,102 @@ export const projects: Project[] = [
     takeaway: {
       line: 'Combining explicit taste profiles with automated queue synthesis turns listening into effortless discovery.',
       body: 'By eliminating repetitive tracks and bridging online streaming with local device storage, music players can deliver a cohesive, uninterrupted audio experience tailored to each listener.',
+    },
+  },
+  {
+    id: 'sri-amman-bakery',
+    name: 'Sri Amman Bakery',
+    category: 'Animated Brand Website',
+    headline: 'Animated heritage bakery website showcasing handcrafted ghee sweets.',
+    description: 'An animated web experience built for Sri Amman Bakery, celebrating handcrafted sweets made with pure homemade ghee through scroll-driven craft storytelling, interactive sweet platters, and signature packaging.',
+    summary: 'Animated bakery website pairing scroll-choreographed craft storytelling with interactive artisanal sweet displays.',
+    role: 'Web & Animation Developer',
+    organization: 'Sri Amman Bakery',
+    timeline: '2026',
+    status: 'Live Website',
+    team: 'Sole Developer',
+    scope: 'Animated landing experience, 4-stage sweet craft ritual, interactive platter annotations, responsive gift box showcase',
+    tags: ['Web Animation', 'Scroll Storytelling', 'Interactive UI', 'Responsive Design', 'Brand Showcase', 'Frontend'],
+    liveUrl: 'https://www.sriammanbakery.in/',
+    metrics: [
+      { value: '4-Stage Ritual', label: 'Ghee, Roast, Craft & Garnish' },
+      { value: '12 Varieties', label: 'Annotated artisanal sweets' },
+    ],
+    color: '#4a1217',
+    ink: '#f7e6c4',
+    cover: {
+      src: sriAmman2,
+      alt: 'Sri Amman Bakery animated craft ritual section displaying stage 03 of 04 and annotated royal sweet platter',
+      width: 1518,
+      height: 823,
+    },
+    problem: {
+      body: 'Traditional neighborhood bakeries and heritage sweet makers often rely on static template sites or social links that fail to convey the warmth, aroma, and artisanal care behind homemade ghee preparation. Sri Amman Bakery needed a memorable digital storefront that honors its craft since 2022 while guiding visitors effortlessly through its signature sweets.',
+      stats: [
+        { value: '4 Stages', label: 'Interactive traditional sweet ritual' },
+        { value: '100% Ghee', label: 'Pure homemade recipe storytelling' },
+      ],
+    },
+    insight: 'Translating physical sweet-making rituals—simmering ghee, roasting, hand-shaping, and garnishing—into tactile scroll animations turns a simple bakery menu into an unforgettable brand story.',
+    decisions: [
+      {
+        title: 'Animated ghee-drip hero & interactive 4-stage craft ritual',
+        body: 'Designed an atmospheric forest-green and gold opening hero featuring an animated glistening ghee drip backdrop over a central sweet platter. Followed it with a scroll-paced 4-stage ritual tracker (Ghee, Roast, Craft, Garnish) paired with interactive platter callouts highlighting Golden Royal Laddu, Pure Homemade Ghee Mysore Pak, Saffron Jalebi, and Pista, Rose & Boost Burfi.',
+        flows: [
+          {
+            label: 'Traditional Sweet Ritual Sequence',
+            steps: ['01 · Ghee', '02 · Roast', '03 · Craft', '04 · Garnish'],
+          },
+        ],
+        shots: [
+          {
+            src: sriAmman1,
+            alt: 'Sri Amman Bakery opening hero featuring animated golden ghee drops and central sweet platter',
+            width: 1521,
+            height: 823,
+            caption: 'Hero section with animated dripping ghee accents and heritage typography.',
+          },
+          {
+            src: sriAmman2,
+            alt: 'Sri Amman Bakery traditional sweet ritual progress bar and annotated platter',
+            width: 1518,
+            height: 823,
+            caption: 'Interactive 4-stage craft ritual with annotated royal sweet platter.',
+          },
+        ],
+      },
+      {
+        title: 'Signature sweets assortment box & festive collection showcase',
+        body: 'Transitioned the dark emerald craft narrative into a warm cream showcase centered around Sri Amman Bakery’s signature burgundy assortment box. Paired clear quality callouts—zero artificial additives, 100% pure homemade ghee, and festive gift packaging—with illustrated scattered sweets and direct navigation to all 12 varieties and sweet profiles.',
+        shots: [
+          {
+            src: sriAmman3,
+            alt: 'Sri Amman Bakery signature sweets assortment box showcase surrounded by illustrated sweets',
+            width: 1513,
+            height: 826,
+            caption: 'Signature Sweets Assortment box presentation with quality highlights and collection links.',
+          },
+        ],
+      },
+    ],
+    result: {
+      body: 'Launched live at sriammanbakery.in, giving Sri Amman Bakery a distinct animated digital presence that highlights its 12 handcrafted varieties, traditional brass-pan craftsmanship, and festive gift boxes across desktop and mobile browsers.',
+      metrics: [
+        { value: 'Live Site', label: 'Published at sriammanbakery.in' },
+        { value: '12 Sweets', label: 'Interactive assortment & profiles' },
+      ],
+      shots: [
+        {
+          src: sriAmman1,
+          alt: 'Sri Amman Bakery live animated website hero view',
+          width: 1521,
+          height: 823,
+        },
+      ],
+    },
+    takeaway: {
+      line: 'Purposeful motion gives heritage food brands an unmistakable sense of warmth and craft.',
+      body: 'Pairing authentic visual storytelling with smooth, interactive transitions lets local artisanal businesses stand out online without sacrificing clarity or usability.',
     },
   },
   {

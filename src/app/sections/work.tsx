@@ -1,13 +1,13 @@
 import { useRef } from 'react'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 
-import { gsap, SplitText, useGSAP, cinematic, motionOk } from '@/lib/gsap'
+import { gsap, ScrollTrigger, SplitText, useGSAP, cinematic, motionOk } from '@/lib/gsap'
 import { Link, useNavigation } from '@/lib/navigation'
 import { featuredProjects, splitChange, type Metric, type Project } from '@/lib/content'
 import { WatchFilm } from '@/components/film-player'
 import { cn } from '@/lib/utils'
 
-const stackQuery = '(min-width: 768px) and (min-height: 640px)'
+const stackQuery = '(min-width: 768px) and (min-height: 560px)'
 
 function offsetWithin(element: HTMLElement, ancestor: HTMLElement) {
   let x = 0
@@ -38,7 +38,7 @@ function ChapterMetric({ metric }: { metric: Metric }) {
   return (
     <div className="flex flex-col-reverse justify-end gap-1.5">
       <dt className="max-w-[22ch] text-[14px] font-medium leading-snug">{metric.label}</dt>
-      <dd className="whitespace-nowrap text-[clamp(1.5rem,2.35vw,2.6rem)] font-bold leading-none tracking-[-0.035em] [font-stretch:106%] tabular">
+      <dd className="whitespace-nowrap text-[clamp(1.25rem,min(2.35vw,3.8svh),2.6rem)] font-bold leading-none tracking-[-0.035em] [font-stretch:106%] tabular">
         <MetricValue value={metric.value} />
       </dd>
     </div>
@@ -54,16 +54,16 @@ function Chapter({ project, index }: { project: Project; index: number }) {
       aria-labelledby={`chapter-${project.id}`}
       data-index={index}
     >
-      <div className="relative flex min-h-[100svh] flex-col px-5 pb-8 pt-[calc(var(--header-height)+2rem)] md:px-10 md:pb-10">
+      <div className="relative flex min-h-[100svh] flex-col px-5 pb-[clamp(1.25rem,3svh,2.5rem)] pt-[calc(var(--header-height)+clamp(0.75rem,2.4svh,2.25rem))] md:px-10">
         <div className="relative z-10 flex flex-1 flex-col md:w-[44%]">
-          <h3 id={`chapter-${project.id}`} className="chapter-title display text-[clamp(3rem,7vw,8.5rem)]">{project.name}</h3>
-          <p className="mt-5 max-w-[28ch] text-[clamp(1.35rem,2.1vw,2.1rem)] font-semibold leading-tight tracking-[-0.02em]">{project.headline}</p>
-          <p className="mt-4 max-w-[44ch] text-[17px] leading-relaxed">{project.description}</p>
+          <h3 id={`chapter-${project.id}`} className="chapter-title display text-[clamp(2.5rem,min(7vw,9svh),8.5rem)]">{project.name}</h3>
+          <p className="mt-[clamp(0.6rem,1.8svh,1.25rem)] max-w-[28ch] text-[clamp(1.1rem,min(2vw,3.1svh),2.1rem)] font-semibold leading-tight tracking-[-0.02em]">{project.headline}</p>
+          <p className="mt-[clamp(0.5rem,1.4svh,1rem)] max-w-[44ch] text-[clamp(0.95rem,2.2svh,1.0625rem)] leading-snug md:leading-relaxed">{project.description}</p>
 
           {project.tags && (
-            <ul className="mt-5 flex flex-wrap gap-2" aria-label={`${project.name} technologies`}>
+            <ul className="mt-[clamp(0.6rem,1.5svh,1.25rem)] flex flex-wrap gap-1.5 md:gap-2" aria-label={`${project.name} technologies`}>
               {project.tags.map((tag) => (
-                <li key={tag} className="rounded-full border border-current/30 px-3 py-1 text-[13px] font-medium opacity-90">
+                <li key={tag} className="rounded-full border border-current/30 px-2.5 py-0.5 text-[12px] font-medium opacity-90 md:px-3 md:py-1 md:text-[13px]">
                   {tag}
                 </li>
               ))}
@@ -74,15 +74,15 @@ function Chapter({ project, index }: { project: Project; index: number }) {
             <img src={project.cover.src} alt={project.cover.alt} width={project.cover.width} height={project.cover.height} loading="lazy" decoding="async" className="w-full rounded-lg shadow-[0_20px_40px_-20px_rgb(0_0_0/0.5)]" />
           </figure>
 
-          <dl className="mt-8 flex flex-wrap gap-x-12 gap-y-6 md:mt-auto md:pt-8">
+          <dl className="mt-[clamp(0.75rem,2svh,2rem)] flex flex-wrap gap-x-10 gap-y-3 md:mt-auto md:gap-x-12 md:pt-[clamp(0.75rem,2svh,2rem)]">
             {project.metrics.slice(0, 2).map((metric) => <ChapterMetric key={metric.label} metric={metric} />)}
           </dl>
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+          <div className="mt-[clamp(0.75rem,2svh,2rem)] flex flex-wrap items-center gap-x-6 gap-y-3">
             <div className="flex flex-wrap gap-3">
               <Link
                 to={`#work/${project.id}`}
                 aria-label={`Read case study: ${project.name}`}
-                className="inline-flex h-12 items-center gap-2 rounded-full px-6 text-[15px] font-semibold transition-transform active:scale-[0.97]"
+                className="inline-flex h-11 items-center gap-2 rounded-full px-5 text-[14px] font-semibold transition-transform active:scale-[0.97] md:h-12 md:px-6 md:text-[15px]"
                 style={{ backgroundColor: project.ink, color: project.color }}
               >
                 Read case study <ArrowUpRight aria-hidden="true" className="size-4" strokeWidth={2} />
@@ -92,14 +92,14 @@ function Chapter({ project, index }: { project: Project; index: number }) {
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex h-12 items-center gap-2 rounded-full border border-current px-6 text-[15px] font-semibold transition-transform active:scale-[0.97]"
+                  className="inline-flex h-11 items-center gap-2 rounded-full border border-current px-5 text-[14px] font-semibold transition-transform active:scale-[0.97] md:h-12 md:px-6 md:text-[15px]"
                 >
                   Live Demo <ArrowUpRight aria-hidden="true" className="size-4" strokeWidth={2} />
                 </a>
               )}
-              {film && <WatchFilm film={film} name={project.name} glyph={project.color} className="h-12 border border-current py-0" />}
+              {film && <WatchFilm film={film} name={project.name} glyph={project.color} className="h-11 border border-current py-0 md:h-12" />}
             </div>
-            <p className="text-[15px] font-medium">{project.role}{project.organization ? ` · ${project.organization}` : ''}</p>
+            <p className="text-[14px] font-medium md:text-[15px]">{project.role}{project.organization ? ` · ${project.organization}` : ''}</p>
           </div>
 
         </div>
@@ -141,6 +141,7 @@ export function SelectedWork() {
         section.dataset.cinematic = 'true'
         const veil = q('.work-veil')[0] as HTMLElement
         const dot = q('.work-dot')[0] as HTMLElement
+        const firstArt = chapters[0]?.querySelector('.chapter-art')
         let radius = 0
         const measure = () => {
           const { x, y } = offsetWithin(dot, veil)
@@ -151,7 +152,13 @@ export function SelectedWork() {
           veil.style.setProperty('--iris-y', `${cy}px`)
         }
         measure()
-        gsap.timeline({
+        let active = true
+        void document.fonts.ready.then(() => {
+          if (!active) return
+          measure()
+          ScrollTrigger.refresh()
+        })
+        const irisTimeline = gsap.timeline({
           scrollTrigger: {
             trigger: q('.chapter-stack')[0],
             start: 'top top',
@@ -165,12 +172,17 @@ export function SelectedWork() {
           .to(q('.work-veil-content'), { scale: 1.16, ease: 'power1.in', duration: 1 }, 0)
           .set(veil, { autoAlpha: 0 }, 1)
 
+        if (firstArt) {
+          irisTimeline.fromTo(firstArt, { yPercent: 8, rotate: -2 }, { yPercent: 0, rotate: 0, ease: 'power2.out', duration: 1 }, 0)
+        }
+
         const stackTop = () => {
           const stackElement = q('.chapter-stack')[0] as HTMLElement
           return stackElement.getBoundingClientRect().top + window.scrollY
         }
         cleanups.push(registerAnchor(`project-${featuredProjects[0].id}`, () => stackTop() + window.innerHeight))
         cleanups.push(() => {
+          active = false
           delete section.dataset.cinematic
           veil.style.removeProperty('--iris-x')
           veil.style.removeProperty('--iris-y')

@@ -1,5 +1,6 @@
 export type ProjectId =
   | 'syncwave'
+  | 'sri-amman-bakery'
   | 'toktrim'
   | 'codeexam'
   | 'cashflow-ai'

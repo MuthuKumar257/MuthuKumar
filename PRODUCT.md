@@ -37,6 +37,7 @@ Cinematic, editorial type-and-photo portfolio:
 4. **Selected Work (Aperture & Stack)**: An aperture opens like a camera shutter onto the featured projects:
    - **TokTrim**: AI prompt cost optimization reducing token consumption by up to 50% with low-latency FastAPI middleware.
    - **SyncWave**: Smart cross-platform music streaming and player application with personalized recommendation algorithms, dynamic queue generation, and local playback.
+   - **Sri Amman Bakery**: Animated heritage bakery and traditional sweets brand showcase featuring interactive craft storytelling and signature gift box presentation.
    - **CodeExam**: Online coding examination platform with secure proctoring safeguards and compiler integration.
    - **CashFlow AI**: AI-assisted financial ledger and analytics system.
    - **Alumnyx**: Cross-platform alumni networking mobile application.

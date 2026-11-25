@@ -1,5 +1,6 @@
 export const projectIds = [
   'syncwave',
+  'sri-amman-bakery',
   'toktrim',
   'codeexam',
   'cashflow-ai',

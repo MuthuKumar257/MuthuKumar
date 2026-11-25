@@ -369,7 +369,7 @@
   mask-image: radial-gradient(circle at var(--iris-x) var(--iris-y), transparent var(--iris-r), #000 calc(var(--iris-r) + 1px));
 }
 
-@media (min-width: 768px) and (min-height: 640px) {
+@media (min-width: 768px) and (min-height: 560px) {
   .chapter-stack .chapter {
     position: sticky;
     top: 0;

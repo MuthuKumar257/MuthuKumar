@@ -3,7 +3,7 @@ import { gsap } from '@/lib/gsap'
 import { cn } from '@/lib/utils'
 import { offsetIn } from '@/sections/hero-notes'
 import { playBackgroundMusic } from '@/components/background-music'
-import wallMask from '../../assets/hardik-bench-wall.png'
+import wallMask from '../../assets/mk-bench-wall.png'
 
 export type CoverContext = {
   q: (selector: string) => HTMLElement[]
