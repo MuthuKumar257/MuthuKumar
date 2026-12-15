@@ -5,7 +5,6 @@ import { Link, useNavigation } from '@/lib/navigation'
 import { photos } from '@/lib/content'
 import { NoteCards, NoteMarks, bindNotes, hideNotes, layoutNotes, noteAt, revealNotes, type Note } from '@/sections/hero-notes'
 import { StarTrails, FocusPoint, Viewfinder, exposure, type CoverContext } from '@/sections/hero-exposure'
-import { playBackgroundMusic } from '@/components/background-music'
 
 function setHeaderTone(clear: boolean) {
   if (clear) document.documentElement.dataset.headerTone = 'clear'
@@ -251,7 +250,6 @@ export function Hero() {
         },
         skippable: (timeline) => {
           const hurry = () => {
-            playBackgroundMusic()
             if (timeline.paused()) {
               timeline.timeScale(1).play()
             }

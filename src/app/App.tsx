@@ -9,7 +9,6 @@ import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { Curtain, type CurtainHandle } from '@/components/curtain'
 import { CursorLabel } from '@/components/cursor-label'
-import { BackgroundMusic } from '@/components/background-music'
 import { HomePage } from '@/pages/home'
 import { WorkPage } from '@/pages/work'
 import { ProjectPage } from '@/pages/project'
@@ -224,7 +223,6 @@ export function App() {
         <SiteFooter />
         <Curtain ref={curtain} />
         <CursorLabel />
-        <BackgroundMusic />
         <p className="sr-only" role="status" aria-live="polite">{announcement}</p>
       </NavigationContext.Provider>
     </ThemeContext.Provider>

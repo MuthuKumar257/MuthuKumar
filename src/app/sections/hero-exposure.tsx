@@ -2,7 +2,6 @@ import type { ReactNode } from 'react'
 import { gsap } from '@/lib/gsap'
 import { cn } from '@/lib/utils'
 import { offsetIn } from '@/sections/hero-notes'
-import { playBackgroundMusic } from '@/components/background-music'
 import wallMask from '../../assets/mk-bench-wall.png'
 
 export type CoverContext = {
@@ -358,7 +357,6 @@ export const exposure = {
       .call(() => hunt.kill(), undefined, 0)
       .to(mark, { x: 0, y: 0, scale: 1, color: '#8cf5a8', duration: 0.3, ease: 'back.out(2.5)' }, 0)
       .to(focus, { opacity: 0, duration: 0.3 }, 0.4)
-      .call(() => playBackgroundMusic(), undefined, 0.4)
       .to(state, { length: 1, duration: 6.8, ease: 'power2.inOut', onUpdate: grow, onComplete: draw }, 0.4)
       .to(dim, { opacity: 0, duration: 6.4, ease: 'power1.inOut' }, 0.5)
       .to(context.subject, { filter: 'brightness(1) saturate(1)', duration: 6.4, ease: 'power1.inOut', clearProps: 'filter' }, 0.5)
