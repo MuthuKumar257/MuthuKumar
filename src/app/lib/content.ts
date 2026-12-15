@@ -64,7 +64,7 @@ export const education = [
 
 export const skills = [
   { group: 'Languages', items: ['C', 'Java', 'Python', 'Rust'] },
-  { group: 'Frontend', items: ['React', 'React Native', 'MEAN stack'] },
+  { group: 'Frontend', items: ['React', 'React Native', 'MERN stack'] },
   { group: 'Backend', items: ['Node.js', 'Express.js', 'Django', 'FastAPI', 'REST APIs'] },
   { group: 'Databases', items: ['SQL', 'MySQL', 'PostgreSQL', 'Supabase'] },
   { group: 'Tools & DevOps', items: ['Linux', 'Git', 'GitHub', 'Vercel'] },
@@ -77,7 +77,7 @@ export const practice = [
   {
     title: 'Full-Stack & Web',
     text: 'Building robust, scalable web applications and responsive cross-platform mobile apps with clean modular architecture.',
-    tools: ['React', 'React Native', 'MEAN stack', 'REST APIs'],
+    tools: ['React', 'React Native', 'MERN stack', 'REST APIs'],
   },
   {
     title: 'AI & Prompt Optimization',
@@ -97,7 +97,7 @@ export const about = {
   story: [
     {
       heading: 'Full-Stack Web Development',
-      body: 'Passionate about engineering reliable web applications and intuitive interfaces using React, React Native, and the MEAN stack. I focus on clean component architectures, efficient state management, and intuitive digital interactions.',
+      body: 'Passionate about engineering reliable web applications and intuitive interfaces using React, React Native, and the MERN stack. I focus on clean component architectures, efficient state management, and intuitive digital interactions.',
     },
     {
       heading: 'Artificial Intelligence & Prompt Optimization',
@@ -152,7 +152,7 @@ export const toolkit = [
   'Rust',
   'C',
   'Java',
-  'MEAN Stack',
+  'MERN Stack',
   'SQL',
   'MySQL',
   'PostgreSQL',

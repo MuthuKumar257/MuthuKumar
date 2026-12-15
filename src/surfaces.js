@@ -23,7 +23,7 @@ export const education = [
 
 export const skillGroups = [
   ['Languages', ['C', 'Java', 'Python', 'Rust']],
-  ['Frontend', ['React', 'React Native', 'MEAN Stack']],
+  ['Frontend', ['React', 'React Native', 'MERN Stack']],
   ['Backend', ['Node.js', 'Express.js', 'Django', 'FastAPI', 'REST APIs']],
   ['Databases & Tools', ['SQL', 'MySQL', 'Linux', 'Git', 'GitHub', 'Vercel', 'AWS', 'Prompt Engineering']],
 ]

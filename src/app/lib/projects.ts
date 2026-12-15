@@ -612,7 +612,7 @@ export const projects: Project[] = [
       },
     ],
     result: {
-      body: 'Built a fluid React Native application that brings students and alumni together, facilitating meaningful career mentorships and direct job referrals.',
+      body: 'Built a fluid React Native application that brings students and alumni together, facilitating MERNingful career mentorships and direct job referrals.',
       metrics: [
         { value: 'iOS & Android', label: 'Single codebase deployment' },
         { value: 'Direct', label: 'Student-to-alumni communication' },
